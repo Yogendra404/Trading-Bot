@@ -1,0 +1,75 @@
+2026-07-01 17:17:30 | INFO     | __main__ | Starting trading bot...
+2026-07-01 17:17:30 | INFO     | __main__ | Symbol=BTC/USDT Timeframe=1m DryRun=True Exchange=binance
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60048.05 Signal=sell
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60042.07 Signal=buy
+2026-07-01 17:17:30 | INFO     | orders | [DRY RUN] Would place BUY market order: 0.001 BTC/USDT
+2026-07-01 17:17:30 | INFO     | orders | Opened LONG BTC/USDT @ 60042.07 (SL=58841.23, TP=62443.75)
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60017.62 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60073.34 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60067.00 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60036.28 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60005.95 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60050.70 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60071.07 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Price=60111.78 Signal=buy
+2026-07-01 17:17:30 | INFO     | __main__ | Demo run complete.2026-07-01 23:13:29 | INFO     | __main__ | Starting trading bot...
+2026-07-01 23:13:29 | INFO     | __main__ | Symbol=BTC/USDT Timeframe=1m DryRun=True Exchange=binance
+2026-07-01 23:13:29 | INFO     | client | Initialized exchange client: binance (dry_run=True)
+2026-07-01 23:13:34 | INFO     | __main__ | Price=60159.87 Signal=buy
+2026-07-01 23:13:34 | INFO     | orders | [DRY RUN] Would place BUY market order: 0.001 BTC/USDT
+2026-07-01 23:13:34 | INFO     | orders | Opened LONG BTC/USDT @ 60159.87 (SL=58956.67, TP=62566.26)
+2026-07-01 23:14:34 | INFO     | __main__ | Price=60201.73 Signal=buy
+2026-07-01 23:15:35 | INFO     | __main__ | Price=60156.85 Signal=buy
+2026-07-01 23:16:35 | INFO     | __main__ | Price=60190.59 Signal=buy
+2026-07-01 23:17:35 | INFO     | __main__ | Price=60181.93 Signal=buy
+2026-07-01 23:18:35 | INFO     | __main__ | Price=60184.02 Signal=buy
+2026-07-01 23:19:36 | INFO     | __main__ | Price=60199.31 Signal=buy
+2026-07-01 23:20:36 | INFO     | __main__ | Price=60181.99 Signal=buy
+2026-07-01 23:21:36 | INFO     | __main__ | Price=60171.99 Signal=buy
+2026-07-01 23:22:37 | INFO     | __main__ | Price=60190.00 Signal=buy
+2026-07-01 23:23:37 | INFO     | __main__ | Price=60217.99 Signal=buy
+2026-07-01 23:24:37 | INFO     | __main__ | Price=60227.91 Signal=buy
+2026-07-01 23:25:37 | INFO     | __main__ | Price=60195.03 Signal=buy
+2026-07-01 23:26:38 | INFO     | __main__ | Price=60205.48 Signal=buy
+2026-07-01 23:27:38 | INFO     | __main__ | Price=60216.02 Signal=buy
+2026-07-01 23:28:38 | INFO     | __main__ | Price=60204.00 Signal=buy
+2026-07-01 23:32:38 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:32:38 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:33:38 | INFO     | __main__ | Price=60159.58 Signal=sell
+2026-07-01 23:33:38 | INFO     | orders | [DRY RUN] Would place SELL market order: 0.001 BTC/USDT
+2026-07-01 23:33:38 | INFO     | orders | Closed LONG BTC/USDT position.
+2026-07-01 23:34:39 | INFO     | __main__ | Price=60159.99 Signal=sell
+2026-07-01 23:35:42 | INFO     | __main__ | Price=60202.00 Signal=sell
+2026-07-01 23:36:42 | INFO     | __main__ | Price=60183.48 Signal=sell
+2026-07-01 23:37:43 | INFO     | __main__ | Price=60111.35 Signal=sell
+2026-07-01 23:38:43 | INFO     | __main__ | Price=60074.01 Signal=sell
+2026-07-01 23:39:52 | INFO     | __main__ | Price=60103.99 Signal=sell
+2026-07-01 23:41:01 | INFO     | __main__ | Price=60066.01 Signal=sell
+2026-07-01 23:42:11 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:42:11 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:43:11 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:43:11 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-01 23:44:13 | INFO     | __main__ | Price=60049.68 Signal=sell
+2026-07-01 23:45:13 | INFO     | __main__ | Price=60068.00 Signal=sell
+2026-07-01 23:46:13 | INFO     | __main__ | Price=60050.01 Signal=sell
+2026-07-01 23:47:14 | INFO     | __main__ | Price=60063.99 Signal=sell
+2026-07-01 23:48:14 | INFO     | __main__ | Price=60132.01 Signal=sell
+2026-07-01 23:49:14 | INFO     | __main__ | Price=60120.00 Signal=sell
+2026-07-01 23:50:15 | INFO     | __main__ | Price=60188.00 Signal=sell
+2026-07-01 23:51:15 | INFO     | __main__ | Price=60142.00 Signal=sell
+2026-07-01 23:52:15 | INFO     | __main__ | Price=60132.02 Signal=sell
+2026-07-01 23:53:16 | INFO     | __main__ | Price=60154.87 Signal=buy
+2026-07-01 23:53:16 | INFO     | orders | [DRY RUN] Would place BUY market order: 0.001 BTC/USDT
+2026-07-01 23:53:16 | INFO     | orders | Opened LONG BTC/USDT @ 60154.87 (SL=58951.77, TP=62561.06)
+2026-07-01 23:54:16 | INFO     | __main__ | Price=60106.01 Signal=buy
+2026-07-01 23:55:16 | INFO     | __main__ | Price=60126.51 Signal=buy
+2026-07-01 23:56:17 | INFO     | __main__ | Price=60136.71 Signal=buy
+2026-07-01 23:57:17 | INFO     | __main__ | Price=60130.01 Signal=buy
+2026-07-01 23:58:17 | INFO     | __main__ | Price=60142.01 Signal=buy
+2026-07-01 23:59:18 | INFO     | __main__ | Price=60146.00 Signal=buy
+2026-07-02 00:00:18 | INFO     | __main__ | Price=60132.00 Signal=buy
+2026-07-02 00:01:18 | INFO     | __main__ | Price=60119.64 Signal=buy
+2026-07-02 00:02:18 | INFO     | __main__ | Price=60150.09 Signal=buy
+2026-07-02 00:03:19 | INFO     | __main__ | Price=60139.41 Signal=buy
+2026-07-02 00:04:19 | INFO     | __main__ | Price=60155.83 Signal=buy
+2026-07-02 00:05:19 | INFO     | __main__ | Price=60176.01 Signal=buy
