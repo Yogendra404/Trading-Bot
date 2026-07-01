@@ -73,3 +73,60 @@
 2026-07-02 00:03:19 | INFO     | __main__ | Price=60139.41 Signal=buy
 2026-07-02 00:04:19 | INFO     | __main__ | Price=60155.83 Signal=buy
 2026-07-02 00:05:19 | INFO     | __main__ | Price=60176.01 Signal=buy
+2026-07-02 00:06:19 | INFO     | __main__ | Price=60223.20 Signal=buy
+2026-07-02 00:07:20 | INFO     | __main__ | Price=60217.22 Signal=buy
+2026-07-02 00:08:20 | INFO     | __main__ | Price=60212.01 Signal=buy
+2026-07-02 00:09:20 | INFO     | __main__ | Price=60218.00 Signal=buy
+2026-07-02 00:10:21 | INFO     | __main__ | Price=60235.15 Signal=buy
+2026-07-02 00:11:21 | INFO     | __main__ | Price=60222.01 Signal=buy
+2026-07-02 00:12:21 | INFO     | __main__ | Price=60232.35 Signal=buy
+2026-07-02 00:13:22 | INFO     | __main__ | Price=60206.00 Signal=buy
+2026-07-02 00:14:22 | INFO     | __main__ | Price=60198.01 Signal=buy
+2026-07-02 00:15:22 | INFO     | __main__ | Price=60207.99 Signal=buy
+2026-07-02 00:16:22 | INFO     | __main__ | Price=60194.15 Signal=buy
+2026-07-02 00:17:23 | INFO     | __main__ | Price=60204.33 Signal=buy
+2026-07-02 00:18:23 | INFO     | __main__ | Price=60159.17 Signal=buy
+2026-07-02 00:19:24 | INFO     | __main__ | Price=60214.62 Signal=buy
+2026-07-02 00:20:24 | INFO     | __main__ | Price=60238.01 Signal=buy
+2026-07-02 00:21:24 | INFO     | __main__ | Price=60282.01 Signal=buy
+2026-07-02 00:22:25 | INFO     | __main__ | Price=60236.71 Signal=buy
+2026-07-02 00:23:25 | INFO     | __main__ | Price=60184.00 Signal=buy
+2026-07-02 00:24:25 | INFO     | __main__ | Price=60163.63 Signal=sell
+2026-07-02 00:24:25 | INFO     | orders | [DRY RUN] Would place SELL market order: 0.001 BTC/USDT
+2026-07-02 00:24:25 | INFO     | orders | Closed LONG BTC/USDT position.
+2026-07-02 00:25:26 | INFO     | __main__ | Price=60111.99 Signal=sell
+2026-07-02 00:26:26 | INFO     | __main__ | Price=60143.99 Signal=sell
+2026-07-02 00:27:27 | INFO     | __main__ | Price=60163.01 Signal=sell
+2026-07-02 00:28:37 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:28:37 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:29:38 | INFO     | __main__ | Price=60160.00 Signal=sell
+2026-07-02 00:30:38 | INFO     | __main__ | Price=60176.00 Signal=sell
+2026-07-02 00:31:38 | INFO     | __main__ | Price=60178.73 Signal=sell
+2026-07-02 00:32:38 | INFO     | __main__ | Price=60243.07 Signal=sell
+2026-07-02 00:33:38 | INFO     | __main__ | Price=60281.99 Signal=sell
+2026-07-02 00:34:39 | INFO     | __main__ | Price=60258.00 Signal=buy
+2026-07-02 00:34:39 | INFO     | orders | [DRY RUN] Would place BUY market order: 0.001 BTC/USDT
+2026-07-02 00:34:39 | INFO     | orders | Opened LONG BTC/USDT @ 60258.00 (SL=59052.84, TP=62668.32)
+2026-07-02 00:35:43 | INFO     | __main__ | Price=60264.00 Signal=buy
+2026-07-02 00:36:43 | INFO     | __main__ | Price=60274.80 Signal=buy
+2026-07-02 00:37:43 | INFO     | __main__ | Price=60250.01 Signal=buy
+2026-07-02 00:38:43 | INFO     | __main__ | Price=60232.00 Signal=buy
+2026-07-02 00:39:44 | INFO     | __main__ | Price=60261.79 Signal=buy
+2026-07-02 00:40:44 | INFO     | __main__ | Price=60285.66 Signal=buy
+2026-07-02 00:41:44 | INFO     | __main__ | Price=60272.89 Signal=buy
+2026-07-02 00:42:46 | INFO     | __main__ | Price=60259.99 Signal=buy
+2026-07-02 00:43:56 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:43:56 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:44:56 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:44:56 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:46:01 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:46:01 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:47:02 | INFO     | __main__ | Price=60298.00 Signal=buy
+2026-07-02 00:48:12 | ERROR    | client | Failed to fetch OHLCV for BTC/USDT: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:48:12 | ERROR    | __main__ | Error during trading loop iteration: binance GET https://api.binance.com/api/v3/klines?interval=1m&limit=50&symbol=BTCUSDT
+2026-07-02 00:49:13 | INFO     | __main__ | Price=60284.02 Signal=buy
+2026-07-02 00:50:14 | INFO     | __main__ | Price=60264.95 Signal=buy
+2026-07-02 00:51:14 | INFO     | __main__ | Price=60228.00 Signal=buy
+2026-07-02 00:52:14 | INFO     | __main__ | Price=60235.16 Signal=buy
+2026-07-02 00:53:15 | INFO     | __main__ | Price=60242.00 Signal=buy
+2026-07-02 00:54:15 | INFO     | __main__ | Price=60261.79 Signal=buy
